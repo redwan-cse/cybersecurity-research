@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-11-29 | **Outlook CVE-2026-124194 Defense: NTLM & EPA Guide** | `DFIR & Architecture` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/outlook-cve-2026-124194-defense-ntlm.html) |
 | 2026-11-29 | **Mitel MiCollab CVE-2026-133323 Defense: UC & WAF** | `Threat Research & OSINT` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-defense.html) |
 | 2026-11-28 | **Mitel MiCollab CVE-2026-133323: AWV Command RCE** | `Threat Research & OSINT` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/mitel-micollab-cve-2026-133323-awv.html) |
 | 2026-11-27 | **Linux KVM CVE-2026-99312 Defense: SVM & Host Guide** | `Systems & Platform Engineering` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/linux-kvm-cve-2026-99312-defense-svm.html) |
