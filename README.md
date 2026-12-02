@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-02 | **wfx-loot GitHub Actions: CI Secret Stealer & Persistence** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/wfx-loot-github-actions-ci-secret.html) |
 | 2026-12-01 | **GeoServer CVE-2026-129243 Defense: WFS & Key Guide** | `Cloud & Infra Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-defense-wfs.html) |
 | 2026-12-01 | **GeoServer CVE-2026-129243: Prefixed WFS RCE Chain** | `Cloud & Infra Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/geoserver-cve-2026-129243-prefixed-wfs.html) |
 | 2026-11-30 | **MONAI Label CVE-2026-133968: AI Path Traversal RCE** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/11/monai-label-cve-2026-133968-ai-path.html) |
