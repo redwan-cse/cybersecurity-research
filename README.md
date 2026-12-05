@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-05 | **Rejetto HFS CVE-2026-61500: PRNG Key Recovery & Relay** | `Threat Research & OSINT` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/rejetto-hfs-cve-2026-61500-prng-key.html) |
 | 2026-12-04 | **Linux Kernel CVE-2026-139281 Defense: IPv6 & nftables** | `Systems & Platform Engineering` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/linux-kernel-cve-2026-139281-defense.html) |
 | 2026-12-04 | **Linux Kernel CVE-2026-139281: IPv6 Conntrack Bypass** | `Systems & Platform Engineering` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/linux-kernel-cve-2026-139281-ipv6.html) |
 | 2026-12-03 | **SAP SAML2 CVE-2026-120017 Defense: Proxy & Trust** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-defense-proxy.html) |
