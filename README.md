@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-07 | **Docker Sandboxes CVE-2026-136998 Defense: Proxy & Kits** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/docker-sandboxes-cve-2026-136998.html) |
 | 2026-12-07 | **Docker Sandboxes CVE-2026-136998: AI Key Proxy Leak** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/docker-sandboxes-cve-2026-136998-ai-key.html) |
 | 2026-12-06 | **Azure APIM CVE-2026-139934 Defense: Keys & VNet** | `DFIR & Architecture` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-defense-keys.html) |
 | 2026-12-06 | **Azure APIM CVE-2026-139934: Classic Tier & DFIR** | `DFIR & Architecture` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/azure-apim-cve-2026-139934-classic-tier.html) |
