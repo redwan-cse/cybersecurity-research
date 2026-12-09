@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-09 | **Apache mod_http2 CVE-2026-119618 Defense: 2.4.71** | `Cloud & Infra Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/apache-modhttp2-cve-2026-119618-defense.html) |
 | 2026-12-08 | **SAP SAML2 CVE-2026-120017: NetWeaver Auth Bypass** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/sap-saml2-cve-2026-120017-netweaver.html) |
 | 2026-12-08 | **Apache mod_http2 CVE-2026-119618: HTTP/2 Race RCE** | `Cloud & Infra Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/apache-modhttp2-cve-2026-119618-http2.html) |
 | 2026-12-07 | **Docker Sandboxes CVE-2026-136998 Defense: Proxy & Kits** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/docker-sandboxes-cve-2026-136998.html) |
