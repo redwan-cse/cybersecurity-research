@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-11 | **HCSEC-2026-64: HashiCorp CI Breach Exposes Signing Keys** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/hcsec-2026-64-hashicorp-ci-breach.html) |
 | 2026-12-10 | **CVE-2026-20961 Defense: Entra Connect & Sync Hardening** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-20961-defense-entra-connect.html) |
 | 2026-12-10 | **CVE-2026-20961: Entra Connect Syncjacking Exploit** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-20961-entra-connect.html) |
 | 2026-12-09 | **HCSEC-2026-64 Defense: Terraform & CI/CD Hardening** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/hcsec-2026-64-defense-terraform-cicd.html) |
