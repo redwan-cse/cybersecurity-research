@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-12 | **CVE-2026-145717: F5 BIG-IP APM TMM Eval Injection** | `Threat Research & OSINT` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-f5-big-ip-apm-tmm-eval.html) |
 | 2026-12-11 | **CVE-2026-142748: NemesIIS IIS & ASP.NET RCE Chain** | `Systems & Platform Engineering` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-iis-aspnet-rce.html) |
 | 2026-12-11 | **HCSEC-2026-64: HashiCorp CI Breach Exposes Signing Keys** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/hcsec-2026-64-hashicorp-ci-breach.html) |
 | 2026-12-10 | **CVE-2026-20961 Defense: Entra Connect & Sync Hardening** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-20961-defense-entra-connect.html) |
