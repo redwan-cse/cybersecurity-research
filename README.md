@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-13 | **CVE-2026-147577 Defense: FortiManager Hardening** | `DFIR & Architecture` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-147577-defense-fortimanager.html) |
 | 2026-12-13 | **CVE-2026-147577: FortiManager Auth Bypass & DFIR** | `DFIR & Architecture` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-147577-fortimanager-auth.html) |
 | 2026-12-12 | **CVE-2026-145717 Defense: F5 BIG-IP APM Hardening** | `Threat Research & OSINT` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-f5-big-ip-apm.html) |
 | 2026-12-12 | **CVE-2026-145717: F5 BIG-IP APM TMM Eval Injection** | `Threat Research & OSINT` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-f5-big-ip-apm-tmm-eval.html) |
