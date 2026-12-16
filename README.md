@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-16 | **CVE-2026-126533 Defense: Kubernetes Hardening Guide** | `Cloud & Infrastructure Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-defense-kubernetes.html) |
 | 2026-12-15 | **CVE-2026-126533: Kubernetes Control Plane Exploit** | `Cloud & Infrastructure Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-kubernetes-control.html) |
 | 2026-12-14 | **CVE-2026-144435 Defense: F5 AI Guardrails Hardening** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-144435-defense-f5-ai.html) |
 | 2026-12-14 | **CVE-2026-144435: F5 AI Guardrails SSRF Exploit** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-144435-f5-ai-guardrails-ssrf.html) |
