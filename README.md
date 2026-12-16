@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-16 | **CVE-2026-142748 Defense: NemesIIS IIS & ASP.NET Guide** | `Systems & Platform Engineering` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-nemesiis-iis.html) |
 | 2026-12-16 | **CVE-2026-140097: Vite Dev Server RCE & Havoc C2** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-140097-vite-dev-server-rce.html) |
 | 2026-12-16 | **CVE-2026-126533 Defense: Kubernetes Hardening Guide** | `Cloud & Infrastructure Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-defense-kubernetes.html) |
 | 2026-12-15 | **CVE-2026-126533: Kubernetes Control Plane Exploit** | `Cloud & Infrastructure Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-126533-kubernetes-control.html) |
