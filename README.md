@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-17 | **CVE-2026-123903: vCenter vmdir LDAP Auth Bypass** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-123903-vcenter-vmdir-ldap-auth.html) |
 | 2026-12-16 | **CVE-2026-140097 Defense: Vite Dev Server Hardening** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-140097-defense-vite-dev-server.html) |
 | 2026-12-16 | **CVE-2026-142748 Defense: NemesIIS IIS & ASP.NET Guide** | `Systems & Platform Engineering` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-defense-nemesiis-iis.html) |
 | 2026-12-16 | **CVE-2026-140097: Vite Dev Server RCE & Havoc C2** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-140097-vite-dev-server-rce.html) |
