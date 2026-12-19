@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-19 | **CVE-2026-142748: NemesIIS Worm & ASP.NET RCE Chain** | `Threat Research & OSINT` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-142748-nemesiis-worm-aspnet.html) |
 | 2026-12-18 | **CVE-2026-52910 Defense: Linux Kernel BPF Hardening** | `Systems & Platform Engineering` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-52910-defense-linux-kernel-bpf.html) |
 | 2026-12-18 | **CVE-2026-52910: Linux Kernel cBPF Reuseport UAF** | `Systems & Platform Engineering` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-52910-linux-kernel-cbpf.html) |
 | 2026-12-17 | **CVE-2026-123903 Defense: vCenter & vmdir Hardening** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-123903-defense-vcenter-vmdir.html) |
