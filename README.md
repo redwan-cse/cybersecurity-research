@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-22 | **CVE-2026-153060: Kubernetes CAPZ Azure Key Theft** | `Cloud & Infrastructure Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-153060-kubernetes-capz-azure.html) |
 | 2026-12-21 | **LiteLLM Proxy Defense: AI Gateway Key Hardening** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/litellm-proxy-defense-ai-gateway-key.html) |
 | 2026-12-21 | **LiteLLM Proxy Security: 5 Flaws & Key Theft Risk** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/litellm-proxy-security-5-flaws-key.html) |
 | 2026-12-20 | **CVE-2026-145717 Defense: BIG-IP APM Hardening** | `DFIR & Architecture` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145717-defense-big-ip-apm.html) |
