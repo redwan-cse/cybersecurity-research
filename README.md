@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-23 | **pymilvus 3.0.6 Defense: PyPI Pipeline Hardening** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/pymilvus-306-defense-pypi-pipeline.html) |
 | 2026-12-23 | **CVE-2026-153060 Defense: K8s CAPZ & Azure Hardening** | `Cloud & Infrastructure Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-153060-defense-k8s-capz-azure.html) |
 | 2026-12-22 | **CVE-2026-153060: Kubernetes CAPZ Azure Key Theft** | `Cloud & Infrastructure Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-153060-kubernetes-capz-azure.html) |
 | 2026-12-21 | **LiteLLM Proxy Defense: AI Gateway Key Hardening** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/litellm-proxy-defense-ai-gateway-key.html) |
