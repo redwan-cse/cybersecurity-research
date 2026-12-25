@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-25 | **CVE-2026-145930: Dirty Wrap Linux kTLS Root Flaw** | `Systems & Platform Engineering` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-145930-dirty-wrap-linux-ktls.html) |
 | 2026-12-24 | **CVE-2026-132566 Defense: Kerberos DC Hardening** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-132566-defense-kerberos-dc.html) |
 | 2026-12-24 | **CVE-2026-132566: Windows Kerberos RCE Analysis** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-132566-windows-kerberos-rce.html) |
 | 2026-12-23 | **pymilvus 3.0.6 Defense: PyPI Pipeline Hardening** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/pymilvus-306-defense-pypi-pipeline.html) |
