@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-27 | **CVE-2026-156441 Defense: CatDV Recovery Guide** | `DFIR & Architecture` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-156441-defense-catdv-recovery.html) |
 | 2026-12-27 | **CVE-2026-156441: CatDV Zero-Day DFIR Analysis** | `DFIR & Architecture` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-156441-catdv-zero-day-dfir.html) |
 | 2026-12-26 | **CVE-2026-138442 Defense: ServiceNow Hardening** | `Threat Research & OSINT` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-138442-defense-servicenow.html) |
 | 2026-12-26 | **CVE-2026-138442: ServiceNow Zero-Day & KEV Brief** | `Threat Research & OSINT` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-138442-servicenow-zero-day-kev.html) |
