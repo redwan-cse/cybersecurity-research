@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-29 | **pymilvus 3.0.6 PyPI Attack: Bot & Pipeline Abuse** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/pymilvus-306-pypi-attack-bot-pipeline.html) |
 | 2026-12-29 | **CVE-2026-160651: sshpiper K8s SSH Auth Bypass** | `Cloud & Infrastructure Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-160651-sshpiper-k8s-ssh-auth.html) |
 | 2026-12-29 | **CVE-2026-160675 Defense: Magic & MCP Hardening** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-160675-defense-magic-mcp.html) |
 | 2026-12-28 | **CVE-2026-160675: Magic MCP Root Takeover Flaw** | `AI Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-160675-magic-mcp-root-takeover.html) |
