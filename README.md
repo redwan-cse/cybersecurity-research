@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2026-12-31 | **CVE-2026-127227: Keycloak Broker SSO Takeover** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-127227-keycloak-broker-sso.html) |
 | 2026-12-30 | **CVE-2026-159194 Defense: Forgejo CI Hardening** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-159194-defense-forgejo-ci.html) |
 | 2026-12-30 | **CVE-2026-160651 Defense: sshpiper K8s Hardening** | `Cloud & Infrastructure Security` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-160651-defense-sshpiper-k8s.html) |
 | 2026-12-29 | **pymilvus 3.0.6 PyPI Attack: Bot & Pipeline Abuse** | `DevSecOps` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/pymilvus-306-pypi-attack-bot-pipeline.html) |
