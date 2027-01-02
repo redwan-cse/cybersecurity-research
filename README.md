@@ -42,6 +42,7 @@ Every research entry follows **The Rule of Pairs**:
 <!-- RESEARCH-CATALOG-START -->
 | Date | Research Publication | Category | Full Technical Writeup |
 |---|---|---|---|
+| 2027-01-02 | **CVE-2026-159651: Anacron Supply-Chain Backdoor** | `Threat Research & OSINT` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2027/01/cve-2026-159651-anacron-supply-chain.html) |
 | 2027-01-01 | **CVE-2026-145930: Dirty Wrap kTLS Kernel Escape** | `Systems & Platform Engineering` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2027/01/cve-2026-145930-dirty-wrap-ktls-kernel.html) |
 | 2026-12-31 | **CVE-2026-127227 Defense: Keycloak SSO Hardening** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2027/01/cve-2026-127227-defense-keycloak-sso.html) |
 | 2026-12-31 | **CVE-2026-127227: Keycloak Broker SSO Takeover** | `Offensive Security & Identity` | [Read Full Analysis & Threat Model](https://blogs.redwan.work/2026/12/cve-2026-127227-keycloak-broker-sso.html) |
